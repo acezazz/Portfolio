@@ -75,6 +75,11 @@ export const projects: Project[] = [
         caption: "Platform overview highlighting age-aware modules, quizzes, and community spaces.",
       },
       {
+        src: "/images/projects/conscious-connections/landing-about.png",
+        alt: "Conscious Connections about section",
+        caption: "Mission and educational approach for learners, guardians, and instructors.",
+      },
+      {
         src: "/images/projects/conscious-connections/login.png",
         alt: "Conscious Connections user login screen",
         caption: "Authentication screen supporting learners, parents/guardians, instructors, and connectors.",
