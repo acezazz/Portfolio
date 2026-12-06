@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, ExternalLink } from "lucide-react";
 import { getProjectBySlug, projects } from "@/lib/projects";
@@ -23,7 +24,29 @@ export async function generateMetadata({
   };
 }
 
-export default async function ProjectCaseStudy({
+export default function ProjectCaseStudy({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  return (
+    <Suspense
+      fallback={
+        <div className="site">
+          <main className="case-study">
+            <div className="wrap">
+              <p className="case-eyebrow">Loading project overview…</p>
+            </div>
+          </main>
+        </div>
+      }
+    >
+      <ProjectCaseStudyContent params={params} />
+    </Suspense>
+  );
+}
+
+async function ProjectCaseStudyContent({
   params,
 }: {
   params: Promise<{ slug: string }>;
