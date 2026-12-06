@@ -214,6 +214,8 @@ export const projects: Project[] = [
     stack: "PHP, MySQL, JavaScript, Bootstrap, FPDF, PhpSpreadsheet",
     image: "/images/projects/e-commerce/login.png",
     imageAlt: "S3A3 Construction Supply customer login interface",
+    url: "https://github.com/acezazz/S3A3-Ecommerce",
+    linkLabel: "VIEW ON GITHUB",
   },
 ];
 
