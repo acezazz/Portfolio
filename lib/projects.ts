@@ -15,6 +15,8 @@ export type Project = {
   description: string;
   problem: string;
   detail: string;
+  whyItHelps: string;
+  outcome: string;
   features: string[];
   highlights: string[];
   challenges?: string[];
@@ -42,6 +44,10 @@ export const projects: Project[] = [
       "Delivering sensitive, age-appropriate sexual health and relationship education requires role separation, guardian oversight for minors, verified community organizations, and strict content moderation.",
     detail:
       "Working collaboratively via Git pull requests on our team's Laravel 12 capstone, I implemented parent-child account registration and linking ('My Parent'), the Connector Community Feed with suggested messages, guardian subscription gifting, Help Center feedback, provider-neutral email registration, suspension/appeal workflow fixes, connector registration notifications, and instructor identity resubmission fixes.",
+    whyItHelps:
+      "Learners get safe, structured lessons and quizzes, guardians can oversee dependents and gift subscriptions, and verified organizations can run moderated community spaces in one place.",
+    outcome:
+      "Conscious Connections establishes a centralized, age-aware learning and community platform—combining structured education, parent-child transparency, instructor tools, and administrative moderation across 812+ commits.",
     features: [
       "Structured learning modules, lessons, quizzes & learner gamification",
       "Age-aware content access & guardian-dependent account linking",
@@ -79,6 +85,10 @@ export const projects: Project[] = [
       "Vehicle owners track repairs, fuel stops, and OR/CR paperwork across scattered spreadsheets and chat photos, leaving no reliable way to calculate true cost-per-kilometre or prove maintenance history to buyers.",
     detail:
       "I designed and built Sigamit end-to-end as a solo project using Next.js 16 App Router, React 19, TypeScript, and Supabase—including PostgreSQL tables with Row-Level Security, private Storage document streams, deterministic fuel/finance analytics, and Gemini AI receipt scanning.",
+    whyItHelps:
+      "Owners can log maintenance, fuel, and OR/CR documents in one timeline, monitor real km/L and cost-per-kilometre, and share a verifiable Digital Vehicle Passport with buyers.",
+    outcome:
+      "Sigamit v2 delivers a full-featured, type-safe automotive ownership platform with 6 SQL migrations, 20/20 passing domain unit tests, and zero third-party UI bloat.",
     features: [
       "Multi-vehicle garage, archived vault & guided onboarding with smart vehicle lookup",
       "Unified vehicle timeline with single-entry maintenance, fuel & expense tracking",
@@ -127,6 +137,10 @@ export const projects: Project[] = [
       "Social apps that combine public microblogging feeds with private messaging need clear separation between client interaction gates, real-time Firestore streams, and privileged moderation actions.",
     detail:
       "I built the 80-file Flutter client using Riverpod state management and GoRouter navigation, integrated with Firebase Authentication, Cloud Firestore, Cloudinary media uploads, and Node.js Cloud Functions for server-authoritative admin commands.",
+    whyItHelps:
+      "Users get a fast, unified mobile experience for threads, replies, and real-time chat, while moderators enforce suspensions and content reports through server-authoritative Cloud Functions.",
+    outcome:
+      "Archives demonstrates clean cross-platform Flutter architecture, real-time Firestore state management, and tested serverless security boundaries.",
     features: [
       "Threads-style social feed with post creation, replies, likes & post archiving",
       "Real-time 1-on-1 chat messaging with emoji reactions & message search",
@@ -140,6 +154,8 @@ export const projects: Project[] = [
       "Includes Firestore security rules tests and fake_cloud_firestore test coverage",
     ],
     stack: "Flutter, Dart, Firebase, Cloud Firestore, Riverpod, Cloudinary",
+    image: "/images/projects/archives/hero.jpg",
+    imageAlt: "Archives mobile social media and real-time chat UI showcase",
     architectureModules: [
       { label: "Client App", detail: "Flutter + Riverpod + GoRouter (80 Dart files)" },
       { label: "Realtime Data", detail: "Cloud Firestore feeds, chats & reactions" },
@@ -163,6 +179,10 @@ export const projects: Project[] = [
       "Manual walk-in registration and cashier queuing create bottlenecks during enrollment periods when student accountabilities, course sections, and payment receipts live in separate tools.",
     detail:
       "In this 3-person team project, I built the Admin Panel (course, section, subject, and dashboard controllers and views), the Student Portal (accountabilities and dashboard), and the Online Payment workflow using Guzzle HTTP requests alongside shared header/footer templates.",
+    whyItHelps:
+      "Administrators can manage academic offerings, staff can process queues and walk-in enrollments, and students can check accountabilities and complete payments in one connected system.",
+    outcome:
+      "The system streamlines multi-role enrollment workflows—connecting admin configuration, cashier/registrar processing, and student self-service.",
     features: [
       "Dedicated Admin, Registrar/Cashier Staff & Student portals",
       "Admin CRUD management for courses, sections & subjects",
@@ -201,6 +221,10 @@ export const projects: Project[] = [
       "Local hardware suppliers need a straightforward online ordering system that tracks stock levels accurately and generates printable sales and inventory reports.",
     detail:
       "Built with PHP, MySQL prepared statements, Bootstrap 5, and JavaScript, featuring customer authentication, catalog filtering, cart management, Cash/GCash checkout, and an admin panel with sales charts and PDF/Excel/CSV report exports.",
+    whyItHelps:
+      "Customers can browse construction supplies and place orders online, while administrators track inventory levels, update order statuses, and export sales reports in seconds.",
+    outcome:
+      "S3A3 Construction Supply delivers a complete storefront-to-admin-reporting workflow backed by prepared MySQL queries and automated PDF/Excel/CSV exports.",
     features: [
       "Filterable construction product catalog & live shopping cart",
       "Customer authentication, Cash & GCash checkout, and order cancellation",
