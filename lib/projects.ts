@@ -34,7 +34,7 @@ export const projects: Project[] = [
     slug: "conscious-connections",
     number: "01",
     name: "Conscious Connections",
-    type: "CAPSTONE PROJECT",
+    type: "ACADEMIC CAPSTONE",
     role: "Full-Stack Developer (Team Capstone)",
     status: "Ongoing / Active Capstone",
     year: "2025–2026",
@@ -68,6 +68,18 @@ export const projects: Project[] = [
     stack: "Laravel, PHP, MySQL, Blade, Alpine.js, Tailwind CSS, Eloquent ORM",
     image: "/images/projects/conscious-connections/hero.png",
     imageAlt: "Conscious Connections landing page hero",
+    screenshots: [
+      {
+        src: "/images/projects/conscious-connections/login.png",
+        alt: "Conscious Connections user login screen",
+        caption: "Authentication screen supporting learners, parents/guardians, instructors, and connectors.",
+      },
+      {
+        src: "/images/projects/conscious-connections/register.png",
+        alt: "Conscious Connections account registration screen",
+        caption: "Provider-neutral account registration and role onboarding flow.",
+      },
+    ],
     url: "https://consciousconnections.online/",
     linkLabel: "VISIT LIVE SITE",
   },
@@ -119,6 +131,16 @@ export const projects: Project[] = [
         alt: "Sigamit workflow page outlining account verification and vehicle timeline logging",
         caption: "Guided owner onboarding and verification workflow built with Next.js App Router.",
       },
+      {
+        src: "/images/projects/sigamit/about.png",
+        alt: "Sigamit about page detailing platform principles",
+        caption: "About page explaining Sigamit's ownership-first record design.",
+      },
+      {
+        src: "/images/projects/sigamit/faq.png",
+        alt: "Sigamit frequently asked questions page",
+        caption: "Accordion FAQ covering privacy, document vault storage, and digital vehicle passports.",
+      },
     ],
     url: "https://github.com/acezazz/AutoLog",
     linkLabel: "VIEW ON GITHUB",
@@ -127,7 +149,7 @@ export const projects: Project[] = [
     slug: "archives",
     number: "03",
     name: "Archives",
-    type: "MOBILE & WEB APP",
+    type: "ACADEMIC MOBILE PROJECT",
     role: "Mobile Developer",
     status: "Functional Build",
     year: "2026",
@@ -199,6 +221,11 @@ export const projects: Project[] = [
     imageAlt: "Neotech Institute of Technology student login portal",
     screenshots: [
       {
+        src: "/images/projects/enrollment/staff-login.png",
+        alt: "Neotech Institute of Technology registrar and cashier staff login portal",
+        caption: "Registrar and cashier staff login portal for walk-in queues and payment processing.",
+      },
+      {
         src: "/images/projects/enrollment/admin-login.png",
         alt: "Neotech Institute of Technology admin login portal",
         caption: "Administrator portal login screen leading to course, section, and subject management.",
@@ -211,7 +238,7 @@ export const projects: Project[] = [
     slug: "s3a3-ecommerce",
     number: "05",
     name: "S3A3 Construction Supply",
-    type: "E-COMMERCE PLATFORM",
+    type: "ACADEMIC E-COMMERCE",
     role: "Full-Stack Developer",
     status: "Complete Academic Build",
     year: "2025",
@@ -238,6 +265,18 @@ export const projects: Project[] = [
     stack: "PHP, MySQL, JavaScript, Bootstrap, FPDF, PhpSpreadsheet",
     image: "/images/projects/e-commerce/login.png",
     imageAlt: "S3A3 Construction Supply customer login interface",
+    screenshots: [
+      {
+        src: "/images/projects/e-commerce/register.png",
+        alt: "S3A3 Construction Supply customer registration page",
+        caption: "Customer account registration interface.",
+      },
+      {
+        src: "/images/projects/e-commerce/admin-login.png",
+        alt: "S3A3 Construction Supply admin login portal",
+        caption: "Administrator login portal for inventory, order, and sales report management.",
+      },
+    ],
     url: "https://github.com/acezazz/S3A3-Ecommerce",
     linkLabel: "VIEW ON GITHUB",
   },
