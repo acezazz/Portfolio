@@ -22,12 +22,30 @@ export default function ResumePreview() {
         <section>
           <h2>Projects &amp; Development Experience</h2>
           <h3>Conscious Connections · Educational Learning Platform</h3>
-          <p>Full-Stack Developer · Thesis Project · Dec 2025–Nov 2026</p>
+          <p>Full-Stack Developer · Academic Capstone · Dec 2025–Nov 2026</p>
           <ul>
             <li>Contributed to a web-based sex education platform with learning modules, lessons, quizzes, and learner progress tracking.</li>
             <li>Implemented application functionality using Laravel, PHP, Blade, Alpine.js, and MySQL.</li>
             <li>Used Eloquent ORM, request validation, and authorization to support data management, application security, and role-based access control.</li>
             <li>Participated in testing, debugging, feature implementation, and deployment-related development tasks.</li>
+          </ul>
+          <h3>Sigamit · Automotive Ownership Platform</h3>
+          <p>Solo Full-Stack Developer · Personal Project · 2026</p>
+          <ul>
+            <li>Built a full-stack vehicle maintenance, fuel, expense, and private document vault platform using Next.js 16, React 19, TypeScript, and Supabase.</li>
+            <li>Designed 6 PostgreSQL migrations with Row-Level Security (RLS), private Storage streams, and verifiable Digital Vehicle Passports.</li>
+            <li>Verified core domain logic with 20/20 passing unit tests (<code>node:test</code>), strict TypeScript checks, and ESLint.</li>
+          </ul>
+          <h3>Archives · Social &amp; Real-Time Messaging App</h3>
+          <p>Mobile Developer · Academic Project · 2026</p>
+          <ul>
+            <li>Developed a Threads-inspired Flutter application with Riverpod state management, GoRouter, Firebase Auth, Cloud Firestore, and Cloudinary.</li>
+            <li>Implemented feeds, real-time 1-on-1 chat with emoji reactions, content reporting, and server-authoritative Cloud Functions moderation.</li>
+          </ul>
+          <h3>Student Enrollment &amp; Queue System</h3>
+          <p>Full-Stack Developer · Academic Team Project · 2025</p>
+          <ul>
+            <li>Built the Admin Panel (course, section, and subject management), Student Portal, and Guzzle-based Online Payment flow using PHP and MySQL.</li>
           </ul>
           <h3>AI-Assisted Development</h3>
           <p>Self-Directed Practice · 2024–Present</p>
@@ -44,9 +62,9 @@ export default function ResumePreview() {
         </section>
         <section>
           <h2>Technical Skills</h2>
-          <p><strong>Languages:</strong> JavaScript, TypeScript, PHP, SQL, HTML, CSS</p>
-          <p><strong>Frameworks &amp; Libraries:</strong> React.js, Next.js, Node.js, Laravel, Tailwind CSS, Alpine.js, Blade</p>
-          <p><strong>Developer Tools:</strong> Git, GitHub, Visual Studio Code, npm, Vercel, PostgreSQL, Vitest, Figma, shadcn/ui</p>
+          <p><strong>Languages:</strong> JavaScript, TypeScript, PHP, Dart, SQL, HTML, CSS</p>
+          <p><strong>Frameworks &amp; Libraries:</strong> React.js, Next.js, Node.js, Laravel, Flutter, Tailwind CSS, Alpine.js, Blade</p>
+          <p><strong>Developer Tools &amp; Databases:</strong> Git, GitHub, Visual Studio Code, npm, Vercel, Supabase, Firebase, PostgreSQL, MySQL, Vitest, Figma, shadcn/ui</p>
           <p><strong>Workflows:</strong> AI-assisted development, agentic coding, prompt engineering, specification-driven development, test-driven development</p>
         </section>
       </article>
